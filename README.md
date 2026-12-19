@@ -1,8 +1,9 @@
-# README för Övning1
+# CS26 – Övning 1
 
-Rättat ursprungskriptet så att det fungerar som det ska. 
+## Beskrivning
+Rättat ursprungsskriptet så att det fungerar som det ska.
 
-Mina kommandon jag lagt till i skriptet:
-hostctl - Visar datorns 
+## Tillagda kommandon
 
-inxi - Fxz  
+- `hostctl` – Visar information om datorns värdnamn och system.
+- `inxi -Fxz` – Visar detaljerad systeminformation om hårdvara och systemkonfiguration.
