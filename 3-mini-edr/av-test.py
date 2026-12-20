@@ -72,6 +72,6 @@ except PermissionError:
 except Exception as e:
     print("[!!!] Filen kunde inte läsas!")
     print("[!!!] AV har tagit bort/karantänat filen.")
-    print("[---] Din AV/EDR-lösning är helt fungerande och skyddar mot kända virus-signaturer.")
+    print("[---] Din AV/EDR-lösning är fungerande och skyddar mot kända virus-signaturer.")
 
 print("[---] AV/EDR-testet är klart.")
