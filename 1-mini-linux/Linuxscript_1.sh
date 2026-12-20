@@ -4,6 +4,8 @@
 #Detta script visar lite kul systeminformation.
 #Author: Tommy Olsson, CS26, Frns Schartau
 #Last update: 2026-12-08
+
+set -o pipefail #bättre felhantering i pipelines
 clear
 
 echo "********************************"
@@ -116,5 +118,5 @@ echo "De här filerna och katalogerna finns där"
 ls -la
 
 echo "Nu är jag trött. Jag går hem"
-cd $Home
+cd $HOME
 exec bash #Startar en ny bash-session från ~ skriv exit så kommer du tillbaka till den gamla
