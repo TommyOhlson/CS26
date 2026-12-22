@@ -73,3 +73,9 @@ För verkliga system bör dedikerade lösenordshashfunktioner som Argon2id, bcry
 
 Hashvärdena kan användas som testdata i nästa steg, exempelvis för att undersöka lösenordsåterställning med Hashcat och maskbaserade attacker.
 
+![PWNED!](pwned.png)
+
+
+
+
+
