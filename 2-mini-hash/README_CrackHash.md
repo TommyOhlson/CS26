@@ -120,3 +120,5 @@ Testa endast med egna hashvärden eller hashvärden som du har uttryckligt tills
 ## Projektets syfte
 
 Övningen demonstrerar praktisk förståelse för hashfunktioner, lösenordssäkerhet, Bash-skriptning och verktyg som används vid säkerhetsgranskning och penetrationstestning.
+
+## ![Sceenshot på när den körts i KaliLinux](2-mini-hash/dump.png)
