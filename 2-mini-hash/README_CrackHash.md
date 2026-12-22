@@ -55,7 +55,8 @@ Kör med standardinställningar:
 
 ```bash
 ./crack-hash.sh
-```
+bash crack-hash.sh
+``` 
 
 Standardvärden:
 
