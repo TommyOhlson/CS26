@@ -106,6 +106,7 @@ Den visar hur flera mindre kommandon kan kombineras till ett användbart verktyg
 - Resultatet från vissa kommandon kan variera mellan Linuxdistributioner.
 - Information om användare och processer kan vara begränsad av aktuella behörigheter.
 
-**Observera:** Scriptet gör ingen automatisk säkerhetsanalys. Det presenterar systeminformation som kan användas som underlag för vidare felsökning och inventering.
+**Observera:** Scriptet gör ingen automatisk säkerhetsanalys. Det presenterar systeminformation som kan användas som underlag för vidare felsökning och inventering. Avsett som inlämning till kursen Applied Script på Frans Schartau. 
+
 
 
