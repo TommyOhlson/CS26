@@ -94,7 +94,12 @@ Dessutom används `inxi`, som installeras automatiskt om användaren godkänner 
 
 Den visar hur flera mindre kommandon kan kombineras till ett användbart verktyg för systeminventering och grundläggande felsökning.
 
-## 7. Begränsningar och säkerhet
+## 7. Har egna implementeringar tagna från linPeas
+
+- SUID-filer: Identifierar program som kan köras med filägarens rättigheter. Ger en möjlighet till privilege escalation.
+- Kollar om användaren har skrivbehörighet till känsliga systemfiler eller kataloger.
+
+## 8. Begränsningar och säkerhet
 
 - Scriptet är anpassat för Debian-baserade distributioner.
 - Installation av `inxi` kräver administratörsbehörighet.
@@ -102,6 +107,5 @@ Den visar hur flera mindre kommandon kan kombineras till ett användbart verktyg
 - Information om användare och processer kan vara begränsad av aktuella behörigheter.
 
 **Observera:** Scriptet gör ingen automatisk säkerhetsanalys. Det presenterar systeminformation som kan användas som underlag för vidare felsökning och inventering.
-
 
 

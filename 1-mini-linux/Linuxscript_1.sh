@@ -4,8 +4,6 @@
 #Detta script visar lite kul systeminformation.
 #Author: Tommy Olsson, CS26, Frns Schartau
 #Last update: 2026-12-08
-
-set -o pipefail #bättre felhantering i pipelines
 clear
 
 echo "********************************"
@@ -117,6 +115,22 @@ printf "\n"
 echo "De här filerna och katalogerna finns där"
 ls -la
 
+echo "[*]--- Inspiretat av LinPeas---"
+printf "\n"
+echo "Kikar efter vilka filer som har SUID-rättigheter."
+echo "SUID kan användas för privilege escalation."
+find / -type f -perm -4000 2>/dev/null #KOllar vilka filer som har SUID -rättigheter -4000. 
+
+printf "\n"
+echo "Kollar skrivbara känsliga filer."
+echo "Linpeas har liknande funktionalitet men mer utförligt"
+
+for file in /etc/passwd /etc/shadow /etc/sudoers /etc/crontab; do
+    [ -w "$file" ] && echo "[!] Writable: $file"
+done
+
+printf "\n"
 echo "Nu är jag trött. Jag går hem"
-cd $HOME
+cd $Home
 exec bash #Startar en ny bash-session från ~ skriv exit så kommer du tillbaka till den gamla
+
