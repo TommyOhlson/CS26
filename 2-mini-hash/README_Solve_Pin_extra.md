@@ -77,3 +77,6 @@ MD5 och SHA-1 är äldre hashfunktioner och bör inte användas för säker lös
 För lösenord rekommenderas i stället specialiserade lösenordshashfunktioner som **Argon2id**, **scrypt** eller **bcrypt**, tillsammans med unika salter och lämpliga kostnadsinställningar.
 
 Uppgiften visar också att upprepad snabb hashning inte automatiskt gör korta PIN-koder säkra. Ett begränsat sökutrymme kan fortfarande testas mycket snabbt.
+Vilket nedan bild visar. Mitt resultat var att hashen knäcktes på en sekund.
+
+![Resultat från PIN2](python_solve.png)
